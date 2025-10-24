@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geologica:wght@100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+  font-size: calc(100vw / 1920 * 10);
+  color: white;
+  font-family: "Geologica", sans-serif;
+  font-weight: 600;
+
+  body::before{
+    content: '';
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='1440' height='1024' viewBox='0 0 1440 1024' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg filter='url(%23filter0_f_1_12)'%3e%3cellipse cx='720.5' cy='855.5' rx='581.5' ry='248.5' fill='%23531384' fill-opacity='0.5'/%3e%3c/g%3e%3cg filter='url(%23filter1_f_1_12)'%3e%3cellipse cx='736.5' cy='109.5' rx='610.5' ry='261.5' fill='%232384A6' fill-opacity='0.5'/%3e%3c/g%3e%3cdefs%3e%3cfilter id='filter0_f_1_12' x='-101' y='367' width='1643' height='977' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3e%3cfeFlood flood-opacity='0' result='BackgroundImageFix'/%3e%3cfeBlend mode='normal' in='SourceGraphic' in2='BackgroundImageFix' result='shape'/%3e%3cfeGaussianBlur stdDeviation='120' result='effect1_foregroundBlur_1_12'/%3e%3c/filter%3e%3cfilter id='filter1_f_1_12' x='-114' y='-392' width='1701' height='1003' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3e%3cfeFlood flood-opacity='0' result='BackgroundImageFix'/%3e%3cfeBlend mode='normal' in='SourceGraphic' in2='BackgroundImageFix' result='shape'/%3e%3cfeGaussianBlur stdDeviation='120' result='effect1_foregroundBlur_1_12'/%3e%3c/filter%3e%3c/defs%3e%3c/svg%3e ");
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-size: cover;
+    background-position: center;
+  }
+
+  body{
+    margin: 0;
+    background-image: linear-gradient(0deg, #323168, #295890);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    position: relative;
+    height: fit-content;
+    min-height: 100vh;
+    .text-border-gradient{
+      background: linear-gradient(to bottom, #490082 25%, #DB00FF 48%, #490082 85%);
+      -webkit-background-clip: text;
+      -webkit-text-stroke: 2px transparent;
+    }
+    .wheel-container .wheel{
+        width: 48.1rem !important;
+        height: 48.1rem !important;
+        font-size: 2.6rem;
+    }
+    .wheel-container{
+        overflow: visible !important;
+    }
+    .wheel-container-indicator:before{
+        content:'';
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='174' height='210' viewBox='0 0 174 210' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg filter='url(%23filter0_d_1_62)'%3e%3cpath d='M121.288 86.9566C121.288 67.9849 105.905 52.6247 86.9564 52.6247C68.0082 52.6247 52.6245 68.0084 52.6245 86.9566C52.6245 105.905 86.9564 156.301 86.9564 156.301C86.9564 156.301 121.288 105.905 121.288 86.9566Z' fill='url(%23paint0_linear_1_62)'/%3e%3cpath d='M86.9332 51.4286C67.3518 51.4286 51.4287 67.3517 51.4287 86.9331C51.4287 106.514 84.5646 154.87 85.9717 156.957L86.9332 158.388L87.8946 156.957C89.3017 154.893 122.438 106.045 122.438 86.9331C122.438 67.8207 106.515 51.4286 86.9332 51.4286ZM86.9332 154.19C81.3753 145.841 53.7738 103.56 53.7738 86.9331C53.7738 68.6414 68.665 53.7737 86.9332 53.7737C105.201 53.7737 120.093 68.6649 120.093 86.9331C120.093 103.56 92.491 145.818 86.9332 154.19Z' fill='url(%23paint1_linear_1_62)'/%3e%3c/g%3e%3cpath d='M117.302 86.9565C117.302 70.1892 103.7 56.6112 86.9566 56.6112C70.2128 56.6112 56.6113 70.2127 56.6113 86.9565C56.6113 103.7 70.2128 117.302 86.9566 117.302C103.7 117.302 117.302 103.7 117.302 86.9565Z' fill='url(%23paint2_linear_1_62)'/%3e%3cdefs%3e%3cfilter id='filter0_d_1_62' x='0.000137329' y='0' width='173.866' height='209.816' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3e%3cfeFlood flood-opacity='0' result='BackgroundImageFix'/%3e%3cfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3e%3cfeOffset/%3e%3cfeGaussianBlur stdDeviation='25.7143'/%3e%3cfeComposite in2='hardAlpha' operator='out'/%3e%3cfeColorMatrix type='matrix' values='0 0 0 0 0.0555556 0 0 0 0 0.0666667 0 0 0 0 0.333333 0 0 0 0.5 0'/%3e%3cfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_1_62'/%3e%3cfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_1_62' result='shape'/%3e%3c/filter%3e%3clinearGradient id='paint0_linear_1_62' x1='72.0323' y1='149.902' x2='114.514' y2='70.3976' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%235977C4'/%3e%3cstop offset='1' stop-color='%2354268D'/%3e%3c/linearGradient%3e%3clinearGradient id='paint1_linear_1_62' x1='61.0997' y1='127.869' x2='116.533' y2='72.9079' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%23789CD2'/%3e%3cstop offset='0.48' stop-color='%23403EA6'/%3e%3cstop offset='1' stop-color='%233E1E72'/%3e%3c/linearGradient%3e%3clinearGradient id='paint2_linear_1_62' x1='64.877' y1='99.9849' x2='93.9614' y2='56.5493' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%23789CD2'/%3e%3cstop offset='0.48' stop-color='%23403EA6'/%3e%3cstop offset='1' stop-color='%233E1E72'/%3e%3c/linearGradient%3e%3c/defs%3e%3c/svg%3e ");
+        background-size: 16rem 19rem;
+        width: 16rem !important;
+        height: 16rem !important;
+        top: -10.5rem;
+        left: calc(50% - 8rem);
+        background-repeat: no-repeat;
+        background-position: center;
+        border: none !important;
+        transform: none !important;
+    }
+    .wheel-container-indicator:after{
+      content:'';
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='160' height='160' viewBox='0 0 160 160' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='78.4656' cy='78.4653' r='61.0286' fill='url(%23paint0_linear_1_49)'/%3e%3cg filter='url(%23filter0_d_1_49)'%3e%3cmask id='path-2-inside-1_1_49' fill='white'%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M78.4653 154.751C36.3338 154.751 2.17955 120.597 2.17955 78.4653C2.17955 36.3339 36.3338 2.1796 78.4653 2.1796C120.597 2.1796 154.751 36.3339 154.751 78.4653C154.751 120.597 120.597 154.751 78.4653 154.751ZM78.4653 139.494C44.7602 139.494 17.4368 112.17 17.4368 78.4653C17.4368 44.7602 44.7602 17.4367 78.4653 17.4367C112.17 17.4367 139.494 44.7602 139.494 78.4653C139.494 112.17 112.17 139.494 78.4653 139.494Z'/%3e%3c/mask%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M78.4653 154.751C36.3338 154.751 2.17955 120.597 2.17955 78.4653C2.17955 36.3339 36.3338 2.1796 78.4653 2.1796C120.597 2.1796 154.751 36.3339 154.751 78.4653C154.751 120.597 120.597 154.751 78.4653 154.751ZM78.4653 139.494C44.7602 139.494 17.4368 112.17 17.4368 78.4653C17.4368 44.7602 44.7602 17.4367 78.4653 17.4367C112.17 17.4367 139.494 44.7602 139.494 78.4653C139.494 112.17 112.17 139.494 78.4653 139.494Z' fill='url(%23paint1_linear_1_49)'/%3e%3cpath d='M3.26935 78.4653C3.26935 119.995 36.9357 153.661 78.4653 153.661V155.841C35.7319 155.841 1.08975 121.199 1.08975 78.4653H3.26935ZM78.4653 3.26939C36.9357 3.26939 3.26935 36.9358 3.26935 78.4653H1.08975C1.08975 35.732 35.7319 1.0898 78.4653 1.0898V3.26939ZM153.661 78.4653C153.661 36.9358 119.995 3.26939 78.4653 3.26939V1.0898C121.199 1.0898 155.841 35.732 155.841 78.4653H153.661ZM78.4653 153.661C119.995 153.661 153.661 119.995 153.661 78.4653H155.841C155.841 121.199 121.199 155.841 78.4653 155.841V153.661ZM18.5266 78.4653C18.5266 111.569 45.3621 138.404 78.4653 138.404V140.584C44.1583 140.584 16.347 112.772 16.347 78.4653H18.5266ZM78.4653 18.5265C45.3621 18.5265 18.5266 45.362 18.5266 78.4653H16.347C16.347 44.1583 44.1583 16.3469 78.4653 16.3469V18.5265ZM138.404 78.4653C138.404 45.362 111.569 18.5265 78.4653 18.5265V16.3469C112.772 16.3469 140.584 44.1583 140.584 78.4653H138.404ZM78.4653 138.404C111.569 138.404 138.404 111.569 138.404 78.4653H140.584C140.584 112.772 112.772 140.584 78.4653 140.584V138.404Z' fill='url(%23paint2_linear_1_49)' fill-opacity='0.5' mask='url(%23path-2-inside-1_1_49)'/%3e%3c/g%3e%3cg filter='url(%23filter1_d_1_49)'%3e%3ccircle cx='78.4662' cy='78.4652' r='27.4286' fill='%236276C0'/%3e%3c/g%3e%3cdefs%3e%3cfilter id='filter0_d_1_49' x='9.57251e-05' y='4.17233e-06' width='159.11' height='159.11' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3e%3cfeFlood flood-opacity='0' result='BackgroundImageFix'/%3e%3cfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3e%3cfeOffset dx='1.0898' dy='1.0898'/%3e%3cfeGaussianBlur stdDeviation='1.63469'/%3e%3cfeComposite in2='hardAlpha' operator='out'/%3e%3cfeColorMatrix type='matrix' values='0 0 0 0 0.12549 0 0 0 0 0.0431373 0 0 0 0 0.00784314 0 0 0 0.75 0'/%3e%3cfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_1_49'/%3e%3cfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_1_49' result='shape'/%3e%3c/filter%3e%3cfilter id='filter1_d_1_49' x='47.609' y='51.0366' width='61.7141' height='61.7143' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3e%3cfeFlood flood-opacity='0' result='BackgroundImageFix'/%3e%3cfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3e%3cfeOffset dy='3.42857'/%3e%3cfeGaussianBlur stdDeviation='1.71429'/%3e%3cfeComposite in2='hardAlpha' operator='out'/%3e%3cfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0'/%3e%3cfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_1_49'/%3e%3cfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_1_49' result='shape'/%3e%3c/filter%3e%3clinearGradient id='paint0_linear_1_49' x1='40.3227' y1='30.5143' x2='112.249' y2='129.141' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%23344692'/%3e%3cstop offset='1' stop-color='%23391372'/%3e%3c/linearGradient%3e%3clinearGradient id='paint1_linear_1_49' x1='157.802' y1='30.151' x2='-35.4173' y2='48.6401' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%23490082'/%3e%3cstop offset='0.32' stop-color='%235168B2'/%3e%3cstop offset='0.6' stop-color='%23799CD2'/%3e%3cstop offset='0.855' stop-color='%23595FB3'/%3e%3c/linearGradient%3e%3clinearGradient id='paint2_linear_1_49' x1='94.7239' y1='-17.8582' x2='11.582' y2='102.808' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%236C8BC5'/%3e%3cstop offset='1' stop-color='%23789CD2'/%3e%3c/linearGradient%3e%3c/defs%3e%3c/svg%3e ");
+      width: 15.2rem;
+      height: 15.2rem;
+      background-size: 100% 100%;
+      display: block;
+      position: absolute;
+      left: calc(50% - 7.6rem);
+      top: calc(50% - 7.6rem);
+    }
+    .wheel .content span{
+        margin-top: 1.5rem;
+        display: block;
+        font-weight: 600;
+        background: linear-gradient(to bottom, #490082 25%, #DB00FF 48%, #490082 85%);
+        -webkit-background-clip: text;
+        -webkit-text-stroke: 2px transparent;
+        color: #fff;
+    }
+
+    .wheel-item{
+      border: 2px solid transparent !important;
+      border-image: linear-gradient(45deg, #DB00FF 0%, #490082 30%) !important;
+      -moz-border-image: -moz-linear-gradient(45deg, #DB00FF 0%, #490082 30%) !important;
+      -webkit-border-image: -webkit-linear-gradient(45deg, #DB00FF 0%, #490082 30%) !important;
+      border-image-slice: 1;
+      box-sizing: border-box;
+    }
+    .btn{
+      background: linear-gradient(0deg, #FFC700 , #E4A400 48%);
+      padding: 1.6rem 14.95rem;
+      border-radius: 4rem;
+      border: none;
+      -webkit-box-shadow: 0px 6px 12px -5px rgba(27, 26, 72, 0.5);
+      -moz-box-shadow: 0px 6px 12px -5px rgba(27, 26, 72, 0.5);
+      box-shadow: 0px 6px 12px -5px rgba(27, 26, 72, 0.5);
+      position: relative;
+      transition: all .24s ease-in-out;
+      &-text{
+          font-size: 3.2rem;
+          line-height: 4rem;
+          display: block;
+          font-weight: 600;
+          color: #fff;
+          text-transform: uppercase;
+      }
+  }
+  .btn:before, .btn:after{
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 4rem;
+  }
+  .btn:before{
+      -webkit-box-shadow: 0px 3px 3px 0px rgba(255, 255, 255, 0.5) inset;
+      -moz-box-shadow: 0px 3px 3px 0px rgba(255, 255, 255, 0.5) inset;
+      box-shadow: 0px 3px 3px 0px rgba(255, 255, 255, 0.5) inset;
+  }
+   .btn:after{
+      -webkit-box-shadow: 0px -4px 3px 0px rgba(0, 0, 0, 0.2) inset;
+      -moz-box-shadow: 0px -4px 3px 0px rgba(0, 0, 0, 0.2) inset;
+      box-shadow: 0px -4px 3px 0px rgba(0, 0, 0, 0.2) inset;
+   }
+   .btn:hover{
+      background: linear-gradient(0deg, #FFEA2F , #ffb800);
+      cursor: pointer;
+      -webkit-box-shadow: 0px 6px 12px -5px #266C9A;
+      -moz-box-shadow: 0px 6px 12px -5px #266C9A;
+      box-shadow: 0px 6px 12px -5px #266C9A;
+   }
+   .btn:active{
+      background: linear-gradient(0deg, #FFC700 , #E4A400);
+      cursor: pointer;
+   }
+  }
+
+}
+
+@media screen and (max-width: 1440px) {
+  html {
+    font-size: calc(100vw / 1440 * 10);
+  }
+}
+@media screen and (max-width: 990px) {
+  html {
+    font-size: calc(100vw / 990 * 10);
+  }
+}
+@media screen and (max-width: 640px) {
+  html {
+    font-size: calc(100vw / 640 * 10);
+  }
+}
